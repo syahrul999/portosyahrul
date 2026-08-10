@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+<rect width="600" height="700" fill="#171a1d"/>
+<circle cx="300" cy="250" r="110" fill="#2b3035"/>
+<path d="M120 650c20-150 110-220 180-220s160 70 180 220" fill="#2b3035"/>
+<text x="300" y="90" text-anchor="middle" fill="#d8ff3e" font-family="Arial" font-size="24">FOTO FORMAL</text>
+<text x="300" y="680" text-anchor="middle" fill="#b7bdc4" font-family="Arial" font-size="18">Ganti dengan foto Anda</text>
+</svg>

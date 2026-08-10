@@ -1,0 +1,14 @@
+CHECKLIST PUBLIKASI
+[ ] Ganti nomor WhatsApp di script.js
+[ ] Ganti email di script.js
+[ ] Tambahkan TikTok jika sudah siap
+[ ] Masukkan CV PDF ke assets/cv/CV-Syahrul-Maulidi.pdf
+[ ] Konfirmasi status setiap foto
+[ ] Ganti foto hero jika sudah ada foto pribadi yang layak
+[ ] Konfirmasi daftar motor yang pernah ditangani
+[ ] Konfirmasi pendidikan dan pengalaman
+[ ] Cek website di HP
+[ ] Tes tombol WhatsApp
+[ ] Tes download CV
+[ ] Tes galeri dan lightbox
+[ ] Deploy ke GitHub Pages
